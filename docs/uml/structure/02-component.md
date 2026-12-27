@@ -10,7 +10,8 @@ flowchart LR
         Controllers["Controllers"]
         Services["Services<br/>materi, soal, gemini"]
         Models["Models<br/>Riwayat, Produk"]
-        Config["Config<br/>prompt, gemini, database"]
+        Config["Config<br/>app, gemini, database, telegram"]
+        Utils["Utils<br/>rule, question, helper"]
     end
 
     DB[("MySQL<br/>tabel riwayat")]
@@ -22,6 +23,7 @@ flowchart LR
     Controllers --> Services
     Controllers --> Models
     Services --> Config
+    Services --> Utils
     Services -- HTTPS --> Gemini
     Models -- Sequelize --> DB
 ```

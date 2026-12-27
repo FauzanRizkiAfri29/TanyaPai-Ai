@@ -35,8 +35,8 @@ Catatan: seluruh keluaran AI dapat keliru. Guru wajib memeriksa materi dan soal 
 ## Instalasi
 
 ```bash
-git clone https://github.com/FauzanRizkiAfri29/PAW-Project-OPMPROJECT.git
-cd PAW-Project-OPMPROJECT
+git clone https://github.com/FauzanRizkiAfri29/TanyaPai-Ai.git
+cd TanyaPai-Ai
 npm install
 ```
 
@@ -99,14 +99,19 @@ Kunci jawaban tidak pernah dikirim ke browser siswa sebelum jawaban dikirim. Pen
 
 ```
 app.js            titik masuk aplikasi
-config/           koneksi database, konfigurasi, prompt AI
+bot/              bot Telegram dan handler perintah (/start, /statistik, /riwayat)
+config/           koneksi database dan konfigurasi (app, gemini, telegram)
 controllers/      logika tiap halaman dan API
-middlewares/      logger dan validasi input
-models/           model Sequelize (Riwayat)
-routes/           definisi route halaman dan API
-services/         pemanggilan Gemini (chat, materi, soal)
-views/            template EJS
+docs/             diagram UML dan laporan tugas
+middlewares/      logger, header keamanan, dan validasi input
+models/           model Sequelize (Riwayat, Produk)
 public/           CSS dan JavaScript sisi klien
+routes/           definisi route halaman dan API
+scripts/          skrip evaluasi AI
+services/         pemanggilan Gemini, riwayat, dan notifikasi Telegram
+tests/            unit test dan integration test (Vitest)
+utils/            helper (aiError, format, sanitize) dan prompt AI (rule.js, question.js)
+views/            template EJS
 ```
 
 ## Keselarasan dengan PRD

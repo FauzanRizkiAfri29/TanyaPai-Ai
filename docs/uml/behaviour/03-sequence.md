@@ -4,11 +4,11 @@
 sequenceDiagram
     actor Guru
     participant UI as Halaman Buat Materi
-    participant R as materi.routes
+    participant R as materiRoutes
     participant V as validateMateriInput
-    participant C as materi.controller
-    participant S as materi.service
-    participant G as gemini.service
+    participant C as materiController
+    participant S as materiService
+    participant G as geminiService
     participant AI as Gemini API
 
     Guru->>UI: Isi topik, klik Buat Materi
