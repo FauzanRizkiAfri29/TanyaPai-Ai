@@ -99,7 +99,7 @@ Kunci jawaban tidak pernah dikirim ke browser siswa sebelum jawaban dikirim. Pen
 
 ```
 app.js            titik masuk aplikasi
-bot/              bot Telegram dan handler perintah (/start, /statistik, /riwayat)
+bot/              bot Telegram dan handler perintah (/start, /statistik, /materi, /soal)
 config/           koneksi database dan konfigurasi (app, gemini, telegram)
 controllers/      logika tiap halaman dan API
 docs/             diagram UML dan laporan tugas
