@@ -1,4 +1,4 @@
-const { generateText } = require("./gemini.service");
+const { generateText } = require("./geminiService");
 const { buildMateriInstruction } = require("../utils/rule");
 
 async function generateMateri(topik) {

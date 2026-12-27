@@ -1,6 +1,6 @@
 const { ai, MODEL } = require("../config/gemini");
 const { buildSystemInstruction } = require("../utils/rule");
-const telegramService = require("./telegram.service");
+const telegramService = require("./telegramService");
 
 const MAX_RETRY = 3;
 const RETRYABLE_STATUS = [429, 500, 503];

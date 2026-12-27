@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-const Riwayat = require('../../../models/riwayat.model');
-const kuisController = require('../../../controllers/kuis.controller');
+const Riwayat = require('../../../models/riwayatModel');
+const kuisController = require('../../../controllers/kuisController');
 const { barisSoal } = require('../../fixtures/data');
 
 const buatRes = () => ({ status: vi.fn().mockReturnThis(), json: vi.fn() });

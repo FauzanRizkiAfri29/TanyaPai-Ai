@@ -1,5 +1,5 @@
 const { pesanErrorAI } = require("../utils/aiError");
-const { generateSoal } = require("../services/soal.service");
+const { generateSoal } = require("../services/soalService");
 
 // POST /api/ai/soal
 async function soal(req, res) {

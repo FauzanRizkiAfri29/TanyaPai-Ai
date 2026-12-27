@@ -1,9 +1,9 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 
-const riwayatService = require('../../../services/riwayat.service');
-const registerStartHandler = require('../../../bot/handlers/start.handler');
-const registerStatistikHandler = require('../../../bot/handlers/statistik.handler');
-const registerRiwayatHandler = require('../../../bot/handlers/riwayat.handler');
+const riwayatService = require('../../../services/riwayatService');
+const registerStartHandler = require('../../../bot/handlers/startHandler');
+const registerStatistikHandler = require('../../../bot/handlers/statistikHandler');
+const registerRiwayatHandler = require('../../../bot/handlers/riwayatHandler');
 const { startBot } = require('../../../bot/bot');
 const { barisMateri, barisSoal } = require('../../fixtures/data');
 

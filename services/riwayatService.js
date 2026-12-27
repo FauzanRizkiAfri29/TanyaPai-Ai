@@ -1,6 +1,6 @@
 const { Op } = require('sequelize');
-const Riwayat = require('../models/riwayat.model');
-const telegramService = require('./telegram.service');
+const Riwayat = require('../models/riwayatModel');
+const telegramService = require('./telegramService');
 
 const BATAS_DAFTAR = 50;
 

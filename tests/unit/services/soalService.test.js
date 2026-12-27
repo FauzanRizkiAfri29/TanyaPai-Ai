@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 const { ai } = require('../../../config/gemini');
-const { generateSoal, normalisasiSoal } = require('../../../services/soal.service');
-const { generateMateri } = require('../../../services/materi.service');
+const { generateSoal, normalisasiSoal } = require('../../../services/soalService');
+const { generateMateri } = require('../../../services/materiService');
 const { soalValid } = require('../../fixtures/data');
 
 const balasan = (text) => vi.spyOn(ai.models, 'generateContent').mockResolvedValue({ text });

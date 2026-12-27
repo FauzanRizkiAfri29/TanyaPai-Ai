@@ -1,4 +1,4 @@
-const { generateText } = require("./gemini.service");
+const { generateText } = require("./geminiService");
 const { buildSoalInstruction } = require("../utils/question");
 
 const HURUF = ["A", "B", "C", "D"];

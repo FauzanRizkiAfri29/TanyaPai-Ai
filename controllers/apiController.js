@@ -1,5 +1,5 @@
-const ProdukModel = require('../models/produk.model');
-const { appName } = require('../config/app.config');
+const ProdukModel = require('../models/produkModel');
+const { appName } = require('../config/appConfig');
 
 // GET /api/status
 exports.getStatus = (req, res) => {
