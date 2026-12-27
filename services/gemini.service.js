@@ -1,5 +1,5 @@
 const { ai, MODEL } = require("../config/gemini");
-const { buildSystemInstruction } = require("../config/aiPrompt");
+const { buildSystemInstruction } = require("../utils/rule");
 const telegramService = require("./telegram.service");
 
 const MAX_RETRY = 3;
