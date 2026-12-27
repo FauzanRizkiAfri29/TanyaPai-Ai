@@ -18,7 +18,7 @@ npm test                       # 89 test
 node scripts/evaluasi-ai.js    # menjalankan seluruh skenario evaluasi (17 panggilan AI)
 ```
 
-Hasil mentah evaluasi tersimpan di `tugas/hasil-evaluasi-week13.md`.
+Hasil mentah evaluasi tersimpan di `docs/tugas/hasil-evaluasi-week13.md`.
 
 ## 2. Pengukuran relevansi dan struktur
 
@@ -47,7 +47,7 @@ Rata-rata relevansi: 4,0. Pada evaluasi awal (sebelum perbaikan prompt) rata-rat
 ![Hasil evaluasi skenario](screenshots/week13/evaluasi-skenario.png)
 ![Chat pertanyaan ambigu](screenshots/week13/chat-ambigu.png)
 
-Nilai diberikan manual oleh penulis berdasarkan jawaban lengkap pada lampiran `tugas/hasil-evaluasi-week13.md`. Jawaban AI tidak deterministik, jadi hasil dapat berbeda pada pengujian ulang. Contohnya No. 4 pada pengujian sebelumnya langsung dijawab "Maksudnya harga apa ya?".
+Nilai diberikan manual oleh penulis berdasarkan jawaban lengkap pada lampiran `docs/tugas/hasil-evaluasi-week13.md`. Jawaban AI tidak deterministik, jadi hasil dapat berbeda pada pengujian ulang. Contohnya No. 4 pada pengujian sebelumnya langsung dijawab "Maksudnya harga apa ya?".
 
 ## 3. Latency dan error handling
 

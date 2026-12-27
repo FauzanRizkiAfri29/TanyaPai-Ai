@@ -1,8 +1,8 @@
 // Skrip evaluasi Praktikum 13: menjalankan skenario uji ke Gemini lalu menyimpan hasilnya ke
-// tugas/hasil-evaluasi-week13.md. Jalankan dengan: node scripts/evaluasi-ai.js
+// docs/tugas/hasil-evaluasi-week13.md. Jalankan dengan: node scripts/evaluasi-ai.js
 const fs = require('fs');
 const path = require('path');
-const { generateReplyWithMetrics } = require('../services/gemini.service');
+const { generateReplyWithMetrics } = require('../services/geminiService');
 
 const JEDA_MS = Number(process.env.JEDA_MS ?? 2000); // jeda antar panggilan agar tidak kena batas kuota
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -113,10 +113,10 @@ ${ringkas}
 
 ${lampiran.join('\n')}`;
 
-  const tujuan = path.join(__dirname, '..', 'tugas', 'hasil-evaluasi-week13.md');
+  const tujuan = path.join(__dirname, '..', 'docs', 'tugas', 'hasil-evaluasi-week13.md');
   fs.mkdirSync(path.dirname(tujuan), { recursive: true });
   fs.writeFileSync(tujuan, md);
-  console.log('\nHasil disimpan ke tugas/hasil-evaluasi-week13.md');
+  console.log('\nHasil disimpan ke docs/tugas/hasil-evaluasi-week13.md');
 }
 
 main().catch((e) => {

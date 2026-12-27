@@ -1,4 +1,4 @@
-const ProdukModel = require('../models/produk.model');
+const ProdukModel = require('../models/produkModel');
 const { formatUptime } = require('../utils/format');
 
 // GET /  -> halaman beranda (EJS) dengan data fitur dari Model

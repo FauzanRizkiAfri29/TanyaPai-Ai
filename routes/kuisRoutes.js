@@ -1,5 +1,5 @@
 const express = require('express');
-const kuisController = require('../controllers/kuis.controller');
+const kuisController = require('../controllers/kuisController');
 
 const router = express.Router();
 

@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 
 const telegramConfigPath = require.resolve('../../../config/telegram');
-const telegramServicePath = require.resolve('../../../services/telegram.service');
+const telegramServicePath = require.resolve('../../../services/telegramService');
 
 // Pastikan entry cache config/telegram tersedia lalu simpan salinannya
 require(telegramConfigPath);
@@ -44,7 +44,7 @@ afterEach(() => {
 });
 
 describe('telegram.service utilitas', () => {
-  const telegramService = require('../../../services/telegram.service');
+  const telegramService = require('../../../services/telegramService');
 
   it('potongTeks menjaga teks pendek tetap utuh', () => {
     expect(telegramService.potongTeks('Wudu dan Tayamum')).toBe('Wudu dan Tayamum');
@@ -99,7 +99,7 @@ describe('telegram.service utilitas', () => {
 
 describe('telegram.service saat bot null (mode test)', () => {
   it('semua fungsi kirim mengembalikan false tanpa melempar error', async () => {
-    const telegramService = require('../../../services/telegram.service');
+    const telegramService = require('../../../services/telegramService');
 
     await expect(telegramService.kirimPesanAdmin('halo')).resolves.toBe(false);
     await expect(

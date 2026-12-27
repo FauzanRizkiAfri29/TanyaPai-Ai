@@ -1,10 +1,10 @@
 const express = require('express');
-const pageController = require('../controllers/page.controller');
-const chatController = require('../controllers/chat.controller');
-const materiController = require('../controllers/materi.controller');
-const soalController = require('../controllers/soal.controller');
-const riwayatController = require('../controllers/riwayat.controller');
-const kuisController = require('../controllers/kuis.controller');
+const pageController = require('../controllers/pageController');
+const chatController = require('../controllers/chatController');
+const materiController = require('../controllers/materiController');
+const soalController = require('../controllers/soalController');
+const riwayatController = require('../controllers/riwayatController');
+const kuisController = require('../controllers/kuisController');
 
 const router = express.Router();
 

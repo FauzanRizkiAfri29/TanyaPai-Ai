@@ -1,5 +1,5 @@
-const { generateText } = require("./gemini.service");
-const { buildMateriInstruction } = require("../config/materiPrompt");
+const { generateText } = require("./geminiService");
+const { buildMateriInstruction } = require("../utils/rule");
 
 async function generateMateri(topik) {
   const text = await generateText(

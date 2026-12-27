@@ -1,5 +1,5 @@
 const { pesanErrorAI } = require("../utils/aiError");
-const { generateMateri } = require("../services/materi.service");
+const { generateMateri } = require("../services/materiService");
 
 // POST /api/ai/materi
 async function materi(req, res) {

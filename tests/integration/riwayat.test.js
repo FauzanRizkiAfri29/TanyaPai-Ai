@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 const request = require('supertest');
 const app = require('../../app');
-const Riwayat = require('../../models/riwayat.model');
+const Riwayat = require('../../models/riwayatModel');
 const { barisSoal, barisMateri } = require('../fixtures/data');
 
 // Database dipalsukan, jadi data asli tidak tersentuh

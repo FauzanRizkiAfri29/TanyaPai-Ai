@@ -1,5 +1,5 @@
 const express = require('express');
-const riwayatController = require('../controllers/riwayat.controller');
+const riwayatController = require('../controllers/riwayatController');
 const validateRiwayatInput = require('../middlewares/validateRiwayatInput');
 
 const router = express.Router();

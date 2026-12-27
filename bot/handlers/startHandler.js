@@ -1,4 +1,4 @@
-const telegramService = require('../../services/telegram.service');
+const telegramService = require('../../services/telegramService');
 
 // Mendaftarkan handler perintah /start
 function registerStartHandler(bot) {

@@ -1,5 +1,5 @@
-const telegramService = require('../../services/telegram.service');
-const riwayatService = require('../../services/riwayat.service');
+const telegramService = require('../../services/telegramService');
+const riwayatService = require('../../services/riwayatService');
 
 function formatTanggalPendek(tanggal) {
   const d = tanggal instanceof Date ? tanggal : new Date(tanggal);

@@ -2,20 +2,20 @@ require('dotenv').config();
 const express = require('express');
 const path = require('path');
 const sequelize = require('./config/database');
-require('./models/riwayat.model'); // daftarkan model agar tabelnya dibuat
+require('./models/riwayatModel'); // daftarkan model agar tabelnya dibuat
 
-const { port, appName } = require('./config/app.config');
+const { port, appName } = require('./config/appConfig');
 const logger = require('./middlewares/logger');
 const errorHandler = require('./middlewares/errorHandler');
 const securityHeaders = require('./middlewares/securityHeaders');
-const pageRoutes = require('./routes/page.routes');
-const apiRoutes = require('./routes/api.routes');
-const chatRoutes = require('./routes/chat.routes');
-const materiRoutes = require('./routes/materi.routes');
-const soalRoutes = require('./routes/soal.routes');
-const riwayatRoutes = require('./routes/riwayat.routes');
-const kuisRoutes = require('./routes/kuis.routes');
-const pageController = require('./controllers/page.controller');
+const pageRoutes = require('./routes/pageRoutes');
+const apiRoutes = require('./routes/apiRoutes');
+const chatRoutes = require('./routes/chatRoutes');
+const materiRoutes = require('./routes/materiRoutes');
+const soalRoutes = require('./routes/soalRoutes');
+const riwayatRoutes = require('./routes/riwayatRoutes');
+const kuisRoutes = require('./routes/kuisRoutes');
+const pageController = require('./controllers/pageController');
 const { startBot } = require('./bot/bot');
 
 const app = express();

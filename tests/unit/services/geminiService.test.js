@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 const { ai } = require('../../../config/gemini');
-const telegramService = require('../../../services/telegram.service');
-const { generateText, generateReply } = require('../../../services/gemini.service');
+const telegramService = require('../../../services/telegramService');
+const { generateText, generateReply } = require('../../../services/geminiService');
 
 afterEach(() => {
   vi.restoreAllMocks();

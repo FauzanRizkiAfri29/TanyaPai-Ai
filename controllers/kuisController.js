@@ -1,4 +1,4 @@
-const Riwayat = require('../models/riwayat.model');
+const Riwayat = require('../models/riwayatModel');
 
 const HURUF = ['A', 'B', 'C', 'D'];
 const BATAS_DAFTAR = 50;

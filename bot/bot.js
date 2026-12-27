@@ -1,8 +1,8 @@
 const bot = require('../config/telegram');
-const telegramService = require('../services/telegram.service');
-const registerStartHandler = require('./handlers/start.handler');
-const registerStatistikHandler = require('./handlers/statistik.handler');
-const registerRiwayatHandler = require('./handlers/riwayat.handler');
+const telegramService = require('../services/telegramService');
+const registerStartHandler = require('./handlers/startHandler');
+const registerStatistikHandler = require('./handlers/statistikHandler');
+const registerRiwayatHandler = require('./handlers/riwayatHandler');
 
 let sudahJalan = false;
 

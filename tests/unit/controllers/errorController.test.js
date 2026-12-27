@@ -1,10 +1,10 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 const { ai } = require('../../../config/gemini');
-const Riwayat = require('../../../models/riwayat.model');
-const { chat } = require('../../../controllers/chat.controller');
-const { materi } = require('../../../controllers/materi.controller');
-const { soal } = require('../../../controllers/soal.controller');
-const riwayat = require('../../../controllers/riwayat.controller');
+const Riwayat = require('../../../models/riwayatModel');
+const { chat } = require('../../../controllers/chatController');
+const { materi } = require('../../../controllers/materiController');
+const { soal } = require('../../../controllers/soalController');
+const riwayat = require('../../../controllers/riwayatController');
 
 const buatRes = () => ({ status: vi.fn().mockReturnThis(), json: vi.fn() });
 const body = { message: 'halo', topik: 'Wudu', jumlah: 1 };

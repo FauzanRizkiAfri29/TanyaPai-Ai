@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 const { Op } = require('sequelize');
-const Riwayat = require('../../../models/riwayat.model');
-const telegramService = require('../../../services/telegram.service');
-const riwayatService = require('../../../services/riwayat.service');
+const Riwayat = require('../../../models/riwayatModel');
+const telegramService = require('../../../services/telegramService');
+const riwayatService = require('../../../services/riwayatService');
 const { barisMateri, barisSoal } = require('../../fixtures/data');
 
 afterEach(() => {

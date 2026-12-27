@@ -1,5 +1,5 @@
 const { pesanErrorAI } = require("../utils/aiError");
-const { generateReply } = require("../services/gemini.service");
+const { generateReply } = require("../services/geminiService");
 
 async function chat(req, res) {
   try {

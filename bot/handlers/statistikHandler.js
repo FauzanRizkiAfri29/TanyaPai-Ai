@@ -1,5 +1,5 @@
-const telegramService = require('../../services/telegram.service');
-const riwayatService = require('../../services/riwayat.service');
+const telegramService = require('../../services/telegramService');
+const riwayatService = require('../../services/riwayatService');
 
 // Mendaftarkan handler perintah /statistik khusus admin
 function registerStatistikHandler(bot) {

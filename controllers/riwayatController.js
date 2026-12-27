@@ -1,4 +1,4 @@
-const riwayatService = require('../services/riwayat.service');
+const riwayatService = require('../services/riwayatService');
 const { bersihkanTeks } = require('../utils/sanitize');
 
 const MAX_CARI = 100;

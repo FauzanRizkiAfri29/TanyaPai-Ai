@@ -1,4 +1,4 @@
-const { normalisasiSoal } = require('../services/soal.service');
+const { normalisasiSoal } = require('../services/soalService');
 const { bersihkanTeks } = require('../utils/sanitize');
 
 const MIN_TOPIK = 3;
