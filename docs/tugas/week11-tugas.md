@@ -36,7 +36,9 @@ Hasil: 2 file, 24 test lulus.
 |---|---|---|---|
 | 91.85% | 84.81% | 83.07% | 91.83% |
 
-![Laporan code coverage](screenshots/coverage.png)
+![Laporan code coverage 1](screenshots/coverage1.png)
+
+![Laporan code coverage 2](screenshots/coverage2.png)
 
 Bagian yang belum tercakup antara lain kode yang hanya berjalan saat server dinyalakan langsung
 (`app.listen`, sinkronisasi database, dan tes koneksi database).
