@@ -11,7 +11,7 @@
 
 Aplikasi dijalankan lokal (`npm start`, MySQL lewat XAMPP) dan diuji manual lewat browser serta Telegram. Proses direkam dalam video (3 menit 52 detik).
 
-Video: https://drive.google.com/file/d/1SvEyR7SmuDIo8tEbxq__rJQXIH07DpwD/view?usp=sharing
+Video: https://drive.google.com/file/d/1RnqbOdpD3QNKmnQYFJ32YYHqVZ6Gp4Up/view?usp=sharing
 
 | No | Skenario | Waktu di video | Hasil |
 |---|---|---|---|
