@@ -73,6 +73,8 @@ npm run dev     # mode pengembangan (restart otomatis)
 npm start       # mode biasa
 ```
 
+Jalankan hanya satu server. Jika port sudah dipakai, aplikasi berhenti dengan pesan gagal.
+
 Buka `http://localhost:3000`. Di terminal harus muncul `Database terhubung, tabel siap`.
 Jika database mati, aplikasi tetap berjalan: chat, materi, dan soal tetap berfungsi,
 hanya fitur Riwayat dan Kuis yang menampilkan pesan "Database belum tersedia".

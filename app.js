@@ -58,7 +58,12 @@ if (require.main === module) {
     .then(() => console.log('Database terhubung, tabel siap'))
     .catch((err) => console.error('Database tidak terhubung, fitur riwayat tidak tersedia:', err.message));
 
-  app.listen(port, () => {
+  app.listen(port, (error) => {
+    // Di Express 5, callback listen juga menerima error (misalnya port sudah dipakai); hentikan proses agar tidak menjalankan bot ganda
+    if (error) {
+      console.error(`Server gagal dijalankan: ${error.message}`);
+      process.exit(1);
+    }
     console.log(`${appName} berjalan di http://localhost:${port}`);
     startBot();
   });
